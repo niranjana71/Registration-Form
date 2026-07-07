@@ -1,0 +1,79 @@
+<h2>Registration Form</h2>
+
+<form action="">
+
+  <fieldset>
+    <legend>Personal Details</legend>
+
+    <label for="fname">First Name:</label>
+    <input type="text" id="fname" name="fname" placeholder="Enter your first name" required> <br><br>
+
+    <label>Select Gender:</label>
+    <input type="radio" id="male" name="gender" required>
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender">
+    <label for="female">Female</label> <br><br>
+
+    <label for="mobile">Mobile no:</label>
+    <input type="tel" id="mobile" name="mobile" placeholder="Enter your mobile number" autocomplete="tel"> <br><br>
+
+    <label for="age">Age:</label>
+    <input type="range" id="age" name="age" min="15" max="80" value="20">
+    <output id="ageOutput">20</output> <br><br>
+
+    <label for="country">Country:</label>
+    <select id="country" name="country">
+      <option value="">Select your country</option>
+      <option value="india">India</option>
+      <option value="usa">USA</option>
+      <option value="uk">UK</option>
+      <option value="canada">Canada</option>
+      <option value="australia">Australia</option>
+    </select> <br><br>
+
+  </fieldset>
+
+  <br>
+
+  <fieldset>
+    <legend>Account Details</legend>
+
+    <label for="email">Email or username:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email" required> <br><br>
+
+    <label for="pwd">Password:</label>
+    <input type="password" id="pwd" name="pwd" placeholder="Enter your password" required> <br><br>
+
+  </fieldset>
+
+  <br>
+
+  <fieldset>
+    <legend>Other Details</legend>
+
+    <label for="upload">Upload a profile picture:</label>
+    <input type="file" id="upload" name="upload"> <br><br>
+
+    <label>
+      <input type="checkbox" name="agree" required> I agree to the terms
+    </label> <br><br>
+
+    <label for="grievance">Additional comments (optional):</label><br>
+    <textarea id="grievance" name="grievance" rows="10" cols="30" placeholder="Type your message here"></textarea>
+
+  </fieldset>
+
+  <br>
+
+  <input type="reset" value="Reset">
+  <input type="submit" value="Create Account">
+
+</form>
+
+<script>
+  const ageSlider = document.getElementById('age');
+  const ageOutput = document.getElementById('ageOutput');
+  ageSlider.addEventListener('input', function() {
+    ageOutput.textContent = this.value;
+  });
+</script>
